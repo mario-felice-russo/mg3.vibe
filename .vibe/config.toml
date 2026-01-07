@@ -1,0 +1,26 @@
+# Mistral Vibe Configuration
+# Project: mg3.vibe
+# Version: 1.0.0
+
+[general]
+active_model = "devstral-2"
+system_prompt_id = "cli"
+
+[tools]
+read_file = { permission = "always" }
+write_file = { permission = "ask" }
+bash = { permission = "ask" }
+grep = { permission = "always" }
+search_replace = { permission = "ask" }
+todo = { permission = "always" }
+
+[paths]
+prompts_dir = ".vibe/prompts"
+logs_dir = ".vibe/logs"
+history_dir = ".vibe/history"
+
+[maui]
+theme_color = "#FF6B35"  # Mistral Orange
+command_button_color = "#1E3A8A"  # Dark Blue
+text_button_style = "small"
+use_icons = false

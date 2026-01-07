@@ -1,0 +1,17 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Mistral Vibe Color Scheme -->
+    <Color x:Key="PrimaryColor">#FF6B35</Color> <!-- Mistral Orange -->
+    <Color x:Key="SecondaryColor">#FF8C42</Color>
+    <Color x:Key="AccentColor">#FF4F00</Color>
+    <Color x:Key="CommandColor">#1E3A8A</Color> <!-- Dark Blue for commands -->
+    <Color x:Key="BackgroundColor">#FFFFFF</Color>
+    <Color x:Key="SurfaceColor">#F5F5F5</Color>
+    <Color x:Key="TextPrimary">#212121</Color>
+    <Color x:Key="TextSecondary">#757575</Color>
+    <Color x:Key="SuccessColor">#4CAF50</Color>
+    <Color x:Key="WarningColor">#FFC107</Color>
+    <Color x:Key="ErrorColor">#F44336</Color>
+
+</ResourceDictionary>
