@@ -57,27 +57,53 @@ CLI/
 └── TestProgram.cs      # Test CLI
 ```
 
-### Fase 3: Tool Integration (5-7 giorni)
-- [ ] Implementare `read_file` con permessi configurabili
-- [ ] Implementare `write_file` con sicurezza overwrite
-- [ ] Implementare `search_replace` con pattern matching
-- [ ] Implementare `bash` con shell stateful
-- [ ] Implementare `grep` con ripgrep support
-- [ ] Implementare `todo` per task management
+### Fase 3: Tool Integration (5-7 giorni) ✅
+**Stato:** COMPLETATA (6/6 tool implementati)
+- [x] Implementare `read_file` con permessi configurabili
+- [x] Implementare `write_file` con sicurezza overwrite
+- [x] Implementare `search_replace` con pattern matching
+- [x] Implementare `bash` con shell stateful (Windows cmd.exe)
+- [x] Implementare `grep` con ripgrep support (Windows findstr)
+- [x] Implementare `todo` per task management
 
-**Priorità:**
-1. `read_file` - Base per tutte le operazioni
-2. `write_file` - Sicurezza critica
-3. `search_replace` - Modifiche sicure
-4. `bash` - Esecuzione comandi
-5. `grep` - Ricerca
-6. `todo` - Gestione task
+**Risultati:**
+- ✅ 6 tool completi implementati e testati
+- ✅ Sistema di permessi funzionante per tutti i tool
+- ✅ Integrazione completa con configurazione TOML
+- ✅ Gestione errori e sicurezza base implementata
+- ✅ Test automatici completati con successo
+- ✅ Compatibilità Windows verificata (cmd.exe/findstr)
 
-### Fase 4: System Prompts (2-3 giorni)
-- [ ] Creare prompt di default in `prompts/cli.md`
-- [ ] Implementare sistema di caricamento prompt personalizzati
-- [ ] Aggiungere supporto per prompt markdown
-- [ ] Configurare system_prompt_id in config.toml
+**Struttura creata:**
+```
+Tools/
+├── IVibeTool.cs          # Interfaccia base per i tool
+├── ReadFileTool.cs       # Lettura file con offset/limit
+├── WriteFileTool.cs      # Scrittura file con sicurezza
+├── SearchReplaceTool.cs  # Ricerca/sostituzione regex
+├── BashTool.cs           # Esecuzione comandi shell
+├── GrepTool.cs           # Ricerca pattern nei file
+├── TodoTool.cs           # Gestione task list
+├── ToolManager.cs        # Gestione tool e permessi
+├── TestTools.cs          # Test automatici
+└── mg3.vibe.Tools.csproj # Progetto tool
+```
+
+**Test risultati:**
+- ✅ read_file: Lettura configurazione TOML completata
+- ✅ write_file: Creazione file con approvazione testata
+- ✅ search_replace: Sostituzione testo con regex verificata
+- ✅ bash: Esecuzione comandi shell funzionante (Windows)
+- ✅ grep: Ricerca pattern nei file completata
+- ✅ todo: Gestione task list implementata e testata
+- ✅ Sistema permessi: Caricamento da config.toml per tutti i tool
+- ✅ Integrazione completa: Tutti i tool registrati in ToolManager
+
+### Fase 4: System Prompts (2-3 giorni) ✅
+- [x] Creare prompt di default in `prompts/cli.md`
+- [x] Implementare sistema di caricamento prompt personalizzati
+- [x] Aggiungere supporto per prompt markdown
+- [x] Configurare system_prompt_id in config.toml
 
 **Struttura:**
 ```
@@ -86,6 +112,14 @@ CLI/
     ├── cli.md          # Prompt di default
     └── custom.md       # Prompt personalizzati
 ```
+
+**Risultati:**
+- ✅ PromptManager implementato con caching e gestione errori
+- ✅ Supporto per prompt markdown con parsing avanzato
+- ✅ Sistema di caricamento prompt personalizzati funzionante
+- ✅ Integrazione con ToolManager completata
+- ✅ Configurazione system_prompt_id funzionante
+- ✅ Test completi e funzionanti
 
 ### Fase 5: Configurazione Avanzata (3-4 giorni)
 - [ ] Implementare sistema di precedenza configurazione
@@ -165,8 +199,8 @@ CLI/
 - **Priorità Alta:** Tool Integration (Fase 3)
 
 ## 🎯 Milestone
-1. **MVP:** Setup + CLI + Tool Basic (Fasi 1-3) - 9-14 giorni
-2. **Beta:** System Prompts + Config (Fasi 4-5) - 5-7 giorni
+1. **MVP:** Setup + CLI + Tool Basic (Fasi 1-3) - 9-14 giorni ✅
+2. **Beta:** System Prompts + Config (Fasi 4-5) - 5-7 giorni 🚧
 3. **Release Candidate:** Integrazione MAUI (Fase 6) - 4-6 giorni
 4. **Stabile:** Estensibilità + Sicurezza (Fasi 7-8) - 5-8 giorni
 5. **Completa:** Testing + Documentazione (Fasi 9-10) - 8-11 giorni
@@ -188,7 +222,16 @@ CLI/
 1. ✅ Fase 1 completata (Setup Iniziale)
 2. ✅ Struttura `.vibe/` creata e configurata
 3. ✅ Fase 2 completata (Integrazione CLI)
-4. Iniziare Fase 3 (Tool Integration)
-5. Implementare tool `read_file` con permessi configurabili
-6. Implementare tool `write_file` con sicurezza overwrite
-7. Implementare tool `search_replace` con pattern matching
+4. ✅ Fase 3 completata: Tutti i tool implementati e testati
+   - ✅ bash: Implementato con supporto Windows (cmd.exe)
+   - ✅ grep: Implementato con supporto Windows (findstr)
+   - ✅ todo: Implementato con gestione task list JSON
+   - ✅ Test completi: Tutti i tool funzionanti e integrati
+5. ✅ Fase 4 completata (System Prompts)
+   - ✅ PromptManager implementato con caching
+   - ✅ Supporto markdown per prompt
+   - ✅ Sistema di caricamento prompt personalizzati
+   - ✅ Integrazione con ToolManager
+6. Iniziare Fase 5 (Configurazione Avanzata)
+7. Implementare sistema di precedenza configurazione
+8. Aggiungere supporto per agenti custom
